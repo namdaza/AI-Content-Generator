@@ -34,7 +34,7 @@ Dự án sử dụng **Google Gemini API** (thông qua SDK `google-genai` mới 
 
 ### 1. Clone dự án
 ```bash
-git clone https://github.com/your-username/AI-Content-Generator.git
+git clone https://github.com/namdaza/AI-Content-Generator.git
 cd AI-Content-Generator
 ```
 
