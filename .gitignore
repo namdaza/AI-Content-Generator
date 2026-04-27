@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (DO NOT UPLOAD API KEYS)
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Streamlit config/state
+.streamlit/
+
+# IDE files
+.vscode/
+.idea/
